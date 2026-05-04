@@ -1,0 +1,2 @@
+Artificial Intelligence (AI) is intelligence demonstrated by machines, as opposed to intelligence of humans and other animals. Example applications include speech recognition, computer vision, translation between (natural) languages, as well as other mappings of inputs.
+Modern AI uses machine learning algorithms. Deep learning is a subset of machine learning.
